@@ -13,7 +13,7 @@ public class TaskRepository {
 
     private List<Task> tareas = new ArrayList<>();
 
-    private TaskRepository(){
+    public TaskRepository(){
 
         tareas.add(new Task(1, "Formular crud","Se inica crud con diferentes validaciones",false));
         tareas.add(new Task(2, "Formular model","Se inica model y se finaliza",true));

@@ -1,6 +1,7 @@
 package com.caso3.demo.Controller;
 
 import java.util.List;
+import java.util.Map;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
@@ -39,8 +40,8 @@ public class TaskController {
     }
 
     @PutMapping("/tasks/{id}")
-    public boolean actulizarEstadoTask(@PathVariable int id, @RequestBody Task task){
-        return servicio.actulizarEstadoTask(task.isEstado(), id);
+    public boolean actulizarEstado(@PathVariable int id, @RequestBody Map<String, Boolean>body){
+        return servicio.actulizarEstadoTask(body.get("estado"), id);
     }
 
     @DeleteMapping("/tasks/{id}")
